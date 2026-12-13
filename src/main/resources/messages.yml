@@ -1,0 +1,44 @@
+# Uses MiniMessage formatting. Colors: <main> <deep> <pale>
+# Placeholders: <prefix> <server> <discord> <player> <reason> <staff> <duration> <left> <date> <id>
+prefix: "<main><b>FLOW VOICE</b> <dark_gray>» "
+words:
+  permanent: "Permanent"
+  never: "Never expires"
+
+# shown above the hotbar every time a muted player speaks (one line only)
+actionbar: "<red><b>🔇 VOICE MUTED</b> <dark_gray>| <white><reason> <dark_gray>| <main><left> <dark_gray>| <pale>by <staff> <dark_gray>| <pale>Appeal: <main><discord>"
+
+mute-notice:
+  - "<deep><st>                                        </st>"
+  - "<prefix><red><b>YOU HAVE BEEN MUTED IN VOICE CHAT</b>"
+  - "<deep>▪ Reason: <white><reason>"
+  - "<deep>▪ Muted by: <white><staff>"
+  - "<deep>▪ Duration: <white><duration>"
+  - "<deep>▪ Time left: <white><left>"
+  - "<pale>You may appeal this mute in our Discord server"
+  - "<main><b><discord></b>"
+  - "<deep><st>                                        </st>"
+
+announce-mute: "<prefix><main><b><player></b> <pale>was voice muted by <main><staff> <pale>for <white><reason> <deep>(<duration>)"
+announce-unmute: "<prefix><pale><player> was voice unmuted by <staff>"
+announce-hover:
+  - "<deep>Reason: <white><reason>"
+  - "<deep>Staff: <white><staff>"
+  - "<deep>Duration: <white><duration>"
+  - "<deep>ID: <white>#<id>"
+
+invalid-duration: "<prefix><red>Invalid duration. Try 30m, 12h, 7d, 1mo or perm."
+unknown-reason: "<prefix><red>Unknown reason. Use /flowvoice reasons"
+bad-reason: "<prefix><red>That reason has a bad duration in offenses.yml."
+invalid-name: "<prefix><red>That is not a valid player name."
+not-found: "<prefix><red>Player not found: <player>"
+self: "<prefix><red>You cannot mute yourself."
+exempt: "<prefix><red>That player is exempt."
+already-muted: "<prefix><red><player> is already voice muted. Use /voiceunmute first."
+not-muted: "<prefix><red><player> is not voice muted."
+done: "<prefix><pale>Done. Mute ID #<id>"
+can-talk: "<prefix><pale>You can talk in voice chat again."
+reloaded: "<prefix><pale>Config reloaded."
+reload-failed: "<prefix><red>Reload failed, check the console. Old settings kept."
+title: "<red><b>VOICE MUTED</b>"
+subtitle: "<main><reason> <dark_gray>| <pale><duration>"

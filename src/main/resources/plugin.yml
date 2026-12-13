@@ -1,0 +1,21 @@
+name: FlowSMPVoiceModeration
+version: 1.1.0
+main: me.ixcloves.flowvoice.VoiceModeration
+api-version: '1.21.11'
+author: ixcloves
+description: Flow SMP Voice Chat Moderation
+depend: [voicechat]
+
+commands:
+  mutevoice: {description: Voice mute with a preset reason, usage: "/mutevoice <player> <reason>", permission: flowvoice.mute}
+  tempvoicemute: {description: Custom voice mute, usage: "/tempvoicemute <player> <duration> [reason]", permission: flowvoice.tempmute}
+  voiceunmute: {description: Remove a voice mute, usage: "/voiceunmute <player>", permission: flowvoice.unmute}
+  flowvoice: {description: Reload or list reasons, usage: "/flowvoice <reload|reasons>", permission: flowvoice.admin}
+
+permissions:
+  flowvoice.mute: {default: op}
+  flowvoice.tempmute: {default: op}
+  flowvoice.unmute: {default: op}
+  flowvoice.admin: {default: op}
+  flowvoice.notify: {default: op}
+  flowvoice.exempt: {default: false}

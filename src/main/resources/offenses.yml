@@ -1,0 +1,58 @@
+# duration: s m h d w mo y or perm
+offenses:
+  earrape: {reason: "Ear Rape", duration: "1d"}
+  micspam: {reason: "Mic Spamming", duration: "1h"}
+  screaming: {reason: "Screaming Into the Mic", duration: "30m"}
+  loudmusic: {reason: "Playing Loud Music", duration: "1h"}
+  soundboard: {reason: "Soundboard Spam", duration: "2h"}
+  voicechanger: {reason: "Abusive Voice Changer Use", duration: "6h"}
+  backgroundnoise: {reason: "Constant Background Noise", duration: "15m"}
+  echoing: {reason: "Intentional Echo", duration: "15m"}
+  breathing: {reason: "Heavy Breathing Into the Mic", duration: "15m"}
+  eating: {reason: "Loud Eating Noises", duration: "15m"}
+  whistling: {reason: "Whistling or Squealing", duration: "30m"}
+  interrupting: {reason: "Repeatedly Interrupting", duration: "30m"}
+  singing: {reason: "Disruptive Singing", duration: "30m"}
+  trolling: {reason: "Trolling", duration: "3h"}
+  annoying: {reason: "Deliberately Annoying Players", duration: "1h"}
+  following: {reason: "Following Players to Bother Them", duration: "6h"}
+  disrupting: {reason: "Disrupting an Event", duration: "12h"}
+  swearing: {reason: "Excessive Swearing", duration: "2h"}
+  insults: {reason: "Insulting Players", duration: "12h"}
+  toxicity: {reason: "Toxicity", duration: "1d"}
+  harassment: {reason: "Harassment", duration: "7d"}
+  bullying: {reason: "Bullying", duration: "7d"}
+  targeting: {reason: "Targeting a Player", duration: "3d"}
+  hatespeech: {reason: "Hate Speech", duration: "30d"}
+  racism: {reason: "Racism", duration: "perm"}
+  homophobia: {reason: "Homophobia", duration: "30d"}
+  sexism: {reason: "Sexism", duration: "30d"}
+  religion: {reason: "Religious Hate", duration: "30d"}
+  slurs: {reason: "Using Slurs", duration: "30d"}
+  sexualcontent: {reason: "Sexual Content", duration: "30d"}
+  sexualharassment: {reason: "Sexual Harassment", duration: "perm"}
+  nsfwaudio: {reason: "Playing NSFW Audio", duration: "30d"}
+  inappropriatetalk: {reason: "Inappropriate Topics", duration: "1d"}
+  drugs: {reason: "Promoting Drugs", duration: "3d"}
+  gore: {reason: "Disturbing or Graphic Talk", duration: "7d"}
+  threats: {reason: "Threats", duration: "perm"}
+  doxxing: {reason: "Leaking Personal Information", duration: "perm"}
+  ddosthreat: {reason: "DDoS Threats", duration: "perm"}
+  selfharm: {reason: "Encouraging Self-Harm", duration: "perm"}
+  blackmail: {reason: "Blackmail", duration: "perm"}
+  recording: {reason: "Sharing Private Recordings", duration: "14d"}
+  impersonation: {reason: "Voice Impersonation", duration: "3d"}
+  staffimpersonation: {reason: "Impersonating Staff", duration: "14d"}
+  staffdisrespect: {reason: "Staff Disrespect", duration: "1d"}
+  ignoringstaff: {reason: "Ignoring Staff Warnings", duration: "1d"}
+  advertising: {reason: "Advertising", duration: "7d"}
+  scamming: {reason: "Scamming in Voice", duration: "14d"}
+  begging: {reason: "Constant Begging", duration: "1h"}
+  drama: {reason: "Starting Drama", duration: "6h"}
+  politics: {reason: "Political Arguments", duration: "12h"}
+  baiting: {reason: "Rage Baiting", duration: "6h"}
+  lying: {reason: "Spreading False Information", duration: "1d"}
+  spoilers: {reason: "Spamming Spoilers", duration: "1h"}
+  language: {reason: "Breaking Language Rules", duration: "1h"}
+  altspeaking: {reason: "Mute Evasion", duration: "30d"}
+  repeated: {reason: "Repeated Voice Rule Breaking", duration: "30d"}

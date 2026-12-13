@@ -1,0 +1,39 @@
+server-name: "Flow SMP"
+discord-link: "discord.gg/wVbFkmrXv"
+
+colors:
+  main: "#7FD4FF"
+  deep: "#3AAFE8"
+  pale: "#D6F3FF"
+
+# true = everyone sees it, false = only staff (flowvoice.notify)
+broadcast:
+  mute: true
+  unmute: true
+
+date-format: "dd MMM yyyy, HH:mm"
+timezone: "UTC"
+# how often the bar above the hotbar refreshes while a muted player talks
+actionbar-interval-ms: 500
+duration-suggestions: ["10m", "30m", "1h", "12h", "1d", "7d", "perm"]
+
+# turn features on or off
+actionbar-enabled: true
+chat-reminder-while-talking: false
+reminder-interval-ms: 10000
+join-reminder: true
+title-on-mute: true
+allow-self-mute: false
+default-reason: "No reason given"
+
+# any Minecraft sound name, or "" for silent
+sounds:
+  muted: "minecraft:block.anvil.land"
+  unmuted: "minecraft:entity.player.levelup"
+  blocked: "minecraft:block.note_block.bass"
+  volume: 1.0
+  pitch: 1.0
+
+# console commands to run, without the slash. {player} and {id} work
+commands-on-mute: []
+commands-on-unmute: []

@@ -1,0 +1,24 @@
+enabled: true
+url: ""
+username: "Flow SMP Voice Moderation"
+avatar-url: ""
+footer: "Flow SMP Voice Moderation"
+show-player-head: true
+
+events:
+  mute:   {enabled: true, title: "🔇 Player Voice Muted",   color: "#FF4D5E"}
+  unmute: {enabled: true, title: "🔊 Player Voice Unmuted", color: "#7FD4FF"}
+
+# put a Discord role ID here to ping it on every punishment, "" for no ping
+ping-role-id: ""
+show-expiry: true
+show-id: true
+labels:
+  player: "👤 Player"
+  staff: "🛡️ Staff"
+  originally: "📌 Originally by"
+  original-reason: "📝 Original reason"
+  duration: "⏳ Duration"
+  reason: "📝 Reason"
+  expires: "📅 Expires"
+  id: "🆔 Mute ID"
